@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "rtklib_bridge", "rtklib_bridge\rtklib_bridge.vcxproj", "{2D3DDC96-1561-475A-A023-34342398E3CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2D3DDC96-1561-475A-A023-34342398E3CC}.Debug|x64.ActiveCfg = Debug|x64
+		{2D3DDC96-1561-475A-A023-34342398E3CC}.Debug|x64.Build.0 = Debug|x64
+		{2D3DDC96-1561-475A-A023-34342398E3CC}.Debug|x86.ActiveCfg = Debug|Win32
+		{2D3DDC96-1561-475A-A023-34342398E3CC}.Debug|x86.Build.0 = Debug|Win32
+		{2D3DDC96-1561-475A-A023-34342398E3CC}.Release|x64.ActiveCfg = Release|x64
+		{2D3DDC96-1561-475A-A023-34342398E3CC}.Release|x64.Build.0 = Release|x64
+		{2D3DDC96-1561-475A-A023-34342398E3CC}.Release|x86.ActiveCfg = Release|Win32
+		{2D3DDC96-1561-475A-A023-34342398E3CC}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BD7283A2-CDD2-41C8-8C0F-4A3DEB156B4C}
+	EndGlobalSection
+EndGlobal
